@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-21T20:59:00Z",
+  "title": "Design System: Anderson Moura Engenharia Civil",
+  "extensions": {
+    "colorMeta": {
+      "blueprint-navy": {
+        "role": "primary",
+        "displayName": "Blueprint Navy",
+        "canonical": "#173a5e",
+        "tonalRamp": ["#071422", "#0b1f33", "#0f2a45", "#173a5e", "#2b5682", "#557fa8", "#9eb9d4", "#e8eef4"]
+      },
+      "blueprint-navy-deep": {
+        "role": "primary",
+        "displayName": "Blueprint Navy Deep",
+        "canonical": "#0f2a45",
+        "tonalRamp": ["#06111d", "#0b1f33", "#0f2a45", "#173a5e", "#2d557e", "#5a7fa5", "#a6bad0", "#e8eef4"]
+      },
+      "blueprint-abyss": {
+        "role": "primary",
+        "displayName": "Blueprint Abyss",
+        "canonical": "#0b1f33",
+        "tonalRamp": ["#040c14", "#081624", "#0b1f33", "#132e49", "#284c70", "#54779a", "#9bb3cb", "#e6edf4"]
+      },
+      "blueprint-tint": {
+        "role": "primary",
+        "displayName": "Blueprint Tint",
+        "canonical": "#e8eef4",
+        "tonalRamp": ["#132435", "#243b52", "#3e5975", "#607d9b", "#8aa4be", "#b7cadc", "#d6e2ed", "#e8eef4"]
+      },
+      "drafting-paper": {
+        "role": "neutral",
+        "displayName": "Drafting Paper",
+        "canonical": "#f4f3ef",
+        "tonalRamp": ["#201f1c", "#3a3833", "#58554e", "#7a766e", "#9e9a90", "#c2beb4", "#e0ddd6", "#f4f3ef"]
+      },
+      "sheet-white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#1f1f1f", "#3d3d3d", "#5c5c5c", "#7d7d7d", "#a1a1a1", "#c7c7c7", "#ebebeb", "#ffffff"]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#15202b",
+        "tonalRamp": ["#0c131a", "#15202b", "#243342", "#3a4d5f", "#586d80", "#8295a6", "#b6c4d1", "#e6ecf2"]
+      },
+      "graphite-body": {
+        "role": "neutral",
+        "displayName": "Graphite Body",
+        "canonical": "#2b3640",
+        "tonalRamp": ["#141a20", "#202931", "#2b3640", "#42505d", "#60707e", "#8796a4", "#b8c3cd", "#e7ecef"]
+      },
+      "graphite-muted": {
+        "role": "neutral",
+        "displayName": "Graphite Muted",
+        "canonical": "#59646e",
+        "tonalRamp": ["#1c2126", "#2e353b", "#434c54", "#59646e", "#76818b", "#9aa3ac", "#c4cbd1", "#eaedf0"]
+      },
+      "control-stroke": {
+        "role": "neutral",
+        "displayName": "Control Stroke",
+        "canonical": "#7a838c",
+        "tonalRamp": ["#1f2226", "#34393f", "#4c535a", "#646c75", "#7a838c", "#9ca4ac", "#c5cbd0", "#ebedf0"]
+      },
+      "alert-terracotta": {
+        "role": "semantic",
+        "displayName": "Alert Terracotta",
+        "canonical": "#a1261b",
+        "tonalRamp": ["#3a0b07", "#5c130d", "#7e1c14", "#a1261b", "#c44538", "#dc7367", "#efb0a8", "#fbe6e4"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero H1 headline only (Archivo 700, 96% stretch, balanced wrap)." },
+      "headline": { "displayName": "Headline", "purpose": "Section H2 headings across light and dark bands." },
+      "title": { "displayName": "Title", "purpose": "Quote form heading and service sheet H3 titles." },
+      "body": { "displayName": "Body", "purpose": "Primary editorial copy, service summaries, and FAQ answers." },
+      "label": { "displayName": "Label", "purpose": "Uppercase technical metadata, form legends, sheet footers, and carimbo headers (12px floor)." }
+    },
+    "shadows": [
+      { "name": "hero-sheet-lift", "value": "0 40px 80px -40px rgb(0 0 0 / 70%)", "purpose": "Elevates the white quote sheet over the dark photographic hero." },
+      { "name": "header-solid", "value": "0 8px 24px -20px rgb(21 32 43 / 50%)", "purpose": "Subtle scroll separation under the solid fixed navbar." },
+      { "name": "floating-cta", "value": "0 14px 30px -12px rgb(0 0 0 / 50%)", "purpose": "Lifts the fixed mobile bottom quote button above content." }
+    ],
+    "motion": [
+      { "name": "control-hover", "value": "background 0.15s, border-color 0.15s", "purpose": "Crisp tactile feedback on buttons and selectable radio cards." },
+      { "name": "header-surface", "value": "background 0.25s, border-color 0.25s, color 0.25s", "purpose": "Transitions the fixed navbar from transparent hero overlay to solid white." },
+      { "name": "card-photo-scale", "value": "transform 0.5s (disabled under prefers-reduced-motion)", "purpose": "Subtle 1.04x photo zoom on service card hover." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "62.5em (1000px at 16px root)" },
+      { "name": "mobile", "value": "40em (640px at 16px root)" },
+      { "name": "compact-laptop-height", "value": "max-height: 760px and min-width: 62.5625em" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary WhatsApp conversion trigger on light surfaces.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z\"/></svg>Enviar pelo WhatsApp</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:13.6px 22.4px;background:var(--navy,#173a5e);color:var(--ink-inverse,#fff);font-family:var(--sans,'Archivo',system-ui,sans-serif);font-weight:650;font-size:16px;text-decoration:none;border:1px solid transparent;border-radius:3px;cursor:pointer;transition:background .15s}.ds-btn-primary:hover{background:var(--navy-2,#0f2a45)}.ds-btn-primary:focus-visible{outline:3px solid var(--navy,#173a5e);outline-offset:3px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action button on warm Drafting Paper bands.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Solicitar orçamento</a>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:13.6px 22.4px;background:transparent;color:var(--ink,#15202b);font-family:var(--sans,'Archivo',system-ui,sans-serif);font-weight:650;font-size:16px;text-decoration:none;border:1px solid var(--ink,#15202b);border-radius:3px;cursor:pointer;transition:background .15s}.ds-btn-outline:hover{background:var(--sheet,#fff)}.ds-btn-outline:focus-visible{outline:3px solid var(--navy,#173a5e);outline-offset:3px}"
+    },
+    {
+      "name": "Light Inverse Button",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Primary high-contrast CTA on dark Blueprint Navy Deep surfaces.",
+      "html": "<div class=\"ds-dark-stage\"><a class=\"ds-btn-light\" href=\"#\">Falar no WhatsApp</a></div>",
+      "css": ".ds-dark-stage{background:var(--navy-2,#0f2a45);padding:16px}.ds-btn-light{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:13.6px 22.4px;background:var(--sheet,#fff);color:var(--navy-2,#0f2a45);font-family:var(--sans,'Archivo',system-ui,sans-serif);font-weight:650;font-size:16px;text-decoration:none;border:1px solid transparent;border-radius:3px;cursor:pointer;transition:background .15s}.ds-btn-light:hover{background:var(--navy-soft,#e8eef4)}.ds-btn-light:focus-visible{outline:3px solid var(--ink-inverse,#fff);outline-offset:3px}"
+    },
+    {
+      "name": "City Select Field",
+      "kind": "input",
+      "refersTo": "select-field",
+      "description": "Sharp-cornered form select with WCAG 3.85:1 Control Stroke border.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">2 · Cidade do imóvel</span><select class=\"ds-select\"><option value=\"\">Selecione a cidade</option><option>Taubaté</option><option>São José dos Campos</option></select></label>",
+      "css": ".ds-field{display:grid;gap:8px;max-width:280px;font-family:var(--sans,'Archivo',system-ui,sans-serif)}.ds-field-label{font-weight:600;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted,#59646e)}.ds-select{font:inherit;font-weight:500;color:var(--ink,#15202b);min-height:44px;padding:10px 12px;border:1px solid var(--control-border,#7a838c);border-radius:0;background:var(--sheet,#fff);cursor:pointer}.ds-select:focus-visible{outline:3px solid var(--navy,#173a5e);outline-offset:3px}"
+    },
+    {
+      "name": "Axis Option Card",
+      "kind": "custom",
+      "refersTo": "service-sheet",
+      "description": "Selectable situation card pairing circular engineering axis badge with plain homeowner phrasing.",
+      "html": "<div class=\"ds-opt-row\"><label class=\"ds-opt\"><span class=\"ds-axis\">A</span><span><b>Preciso vender, financiar ou averbar</b><small>e o imóvel não está regularizado</small></span></label><label class=\"ds-opt ds-opt-active\"><span class=\"ds-axis\">B</span><span><b>Vou construir ou ampliar</b><small>casa, comércio ou novo pavimento</small></span></label></div>",
+      "css": ".ds-opt-row{display:grid;gap:8px;max-width:340px;font-family:var(--sans,'Archivo',system-ui,sans-serif)}.ds-opt{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:12px;border:1px solid var(--control-border,#7a838c);background:var(--sheet,#fff);cursor:pointer;transition:border-color .15s,background .15s}.ds-opt:hover{border-color:var(--navy,#173a5e);background:var(--sheet-hover,#fbfbfa)}.ds-opt-active{border-color:var(--navy,#173a5e);background:var(--navy-soft,#e8eef4);box-shadow:inset 0 -3px 0 var(--navy,#173a5e)}.ds-axis{display:inline-grid;place-items:center;width:26px;height:26px;border:1px solid var(--ink,#15202b);border-radius:50%;font-weight:600;font-size:12px;color:var(--ink,#15202b);background:var(--sheet,#fff)}.ds-opt-active .ds-axis{background:var(--navy,#173a5e);border-color:var(--navy,#173a5e);color:var(--ink-inverse,#fff)}.ds-opt b{display:block;font-size:15px;font-weight:600;line-height:1.25;color:var(--ink,#15202b)}.ds-opt small{display:block;font-size:13px;line-height:1.35;color:var(--muted,#59646e);margin-top:2px}"
+    },
+    {
+      "name": "Service Sheet & Carimbo",
+      "kind": "card",
+      "refersTo": "service-sheet",
+      "description": "Flat bordered architectural plate with priority badge, definition list, and sheet-index footer.",
+      "html": "<article class=\"ds-svc\"><div class=\"ds-svc-body\"><span class=\"ds-badge\">Mais procurado</span><h3>Regularização na prefeitura</h3><p>Levantamento do imóvel, plantas, memorial, ART e acompanhamento do processo até a aprovação.</p></div><div class=\"ds-svc-foot\"><span>Folha 01</span><span>Documentação</span></div></article>",
+      "css": ".ds-svc{max-width:300px;background:var(--sheet,#fff);border:1px solid var(--line-2,#c9c5bc);font-family:var(--sans,'Archivo',system-ui,sans-serif)}.ds-svc-body{padding:22px 24px;display:flex;flex-direction:column;gap:10px}.ds-badge{align-self:flex-start;font-weight:600;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--navy,#173a5e);border:1px solid var(--navy,#173a5e);padding:2px 8px}.ds-svc h3{margin:0;font-size:19px;font-weight:700;line-height:1.2;color:var(--ink,#15202b);letter-spacing:-.022em}.ds-svc p{margin:0;font-size:15px;line-height:1.55;color:var(--muted,#59646e)}.ds-svc-foot{display:flex;justify-content:space-between;padding:9px 14px;border-top:1px solid var(--ink,#15202b);font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#59646e)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Sheet",
+    "overview": "This visual system borrows the quiet authority of a Brazilian civil engineering drawing sheet (prancha técnica). Warm off-white drafting paper grounds the reading flow, crisp white sheets organize structured specifications, and deep blueprint navy anchors high-stakes entry and closing moments without feeling corporate or decorative.\n\nEvery structural cue earns its place from engineering documentation: hairline borders instead of soft drop-shadowed cards, circular axis markers (A–E) for guided intake options, tabular numerals throughout, and a formal title-block stamp (carimbo) anchoring the quote form. Because homeowners often arrive anxious about municipal regularization or structural cracks, the system pairs technical precision with calm, high-contrast legibility and plain-spoken hierarchy.",
+    "keyCharacteristics": [
+      "Warm bond-paper canvas paired with sharp-cornered white technical sheets and deep blueprint-navy bookends.",
+      "Hairline structural grids and title-block stamps replacing generic rounded SaaS cards.",
+      "Single variable grotesque family (Archivo) using condensed display stretch (96%) and tabular numerals to deliver engineering rigor with zero third-party font overhead.",
+      "Accessible, high-contrast controls engineered for mobile WhatsApp-first conversion and 200% text scaling."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Band Navy Rule",
+        "body": "Blueprint Navy Deep occupies only the hero entry and closing contact band; the middle body always stays on warm Drafting Paper so services, credentials, and FAQs read like clean printed sheets.",
+        "section": "colors"
+      },
+      {
+        "name": "The Control Stroke Rule",
+        "body": "Never reuse decorative hairline tokens (#dcd9d2, #c9c5bc) for interactive form borders; interactive fields and selectable options always use Control Stroke (#7a838c) or Blueprint Navy so boundaries stay above 3:1 contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The Inverse Focus Rule",
+        "body": "On dark navy surfaces and the transparent hero header, keyboard focus rings switch to pure Inverse Ink (#ffffff); inside white sheets nested on dark bands (such as the hero quote form), focus rings revert to Blueprint Navy (#173a5e).",
+        "section": "colors"
+      },
+      {
+        "name": "The 12px Functional Floor Rule",
+        "body": "No readable label, footer stamp, disclaimer, or axis badge may drop below 0.75rem (12px).",
+        "section": "typography"
+      },
+      {
+        "name": "The Honest Type Token Rule",
+        "body": "Do not label a proportional sans-serif as monospace; technical uppercase labels use --label-font (Archivo) with font-variant-numeric: tabular-nums.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Content grids, service sheets, portrait frames, and credential strips never carry drop shadows; they sit flush inside 1px borders.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep all functional labels, stamps, footers, and disclaimers at or above 0.75rem (12px).",
+      "Do use Control Stroke (#7a838c) or Blueprint Navy (#173a5e) for interactive input and option borders so UI boundaries exceed 3:1 contrast.",
+      "Do switch :focus-visible rings to #ffffff on dark navy bands and revert to #173a5e on white sheets nested inside dark bands.",
+      "Do reserve the subtle 32px blueprint grid overlay strictly for the dark navy engineering hero and closing contact bands.",
+      "Do suppress spatial hover transforms (.svc:hover .art img { transform: none }) and smooth-scroll under prefers-reduced-motion: reduce while keeping subtle color/border state feedback intact."
+    ],
+    "donts": [
+      "Don't add soft rounded card shadows (border-radius: 12px+, heavy ambient shadows) to service grids or credential strips—keep technical sheets flat and sharp-cornered.",
+      "Don't introduce raw un-tokenized hex colors for dark-band text; use --ink-inverse, --text-inverse, and --muted-inverse.",
+      "Don't prefix section headings with decorative sequential chapter numbers (01 / 02 / 03) unless the numbering carries functional order like intake steps 1 · / 2 · or sheet indices Folha 01–04.",
+      "Don't disable the primary quote submit button when fields are incomplete—validate on click/Enter, announce the error via role=\"alert\", and focus the missing field.",
+      "Don't hide navigation links on mobile/tablet without keeping the <details> menu accessible, and never serve unscaled multi-hundred-kilobyte portraits into tiny avatar slots."
+    ]
+  }
+}

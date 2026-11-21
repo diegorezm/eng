@@ -34,7 +34,8 @@
 
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-  <link rel="preload" href="./assets/images/obra-vale-do-paraiba.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="./assets/images/obra-vale-do-paraiba-768.webp" as="image" type="image/webp" media="(max-width: 768px)" fetchpriority="high">
+  <link rel="preload" href="./assets/images/obra-vale-do-paraiba.webp" as="image" type="image/webp" media="(min-width: 769px)" fetchpriority="high">
   <link rel="preload" href="./assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./style.css">
   <script>document.documentElement.classList.add("js")</script>
@@ -276,12 +277,22 @@
     <a class="brand" href="#inicio" aria-label="Anderson Moura, engenheiro civil, início"><span class="mark">AM</span><span><strong>Anderson Moura</strong><small>ENGENHEIRO CIVIL · CREA-SP</small></span></a>
     <nav class="main" aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#duvidas">Dúvidas</a></nav>
     <a class="btn btn-primary" data-wa href="https://wa.me/5512900000000"><img src="./assets/images/whatsapp.svg" width="19" height="19" alt="">Falar no WhatsApp</a>
+    <details class="nav-menu" data-nav-menu>
+      <summary aria-label="Abrir menu de navegação"><span>Menu</span><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M3 6h14M3 10h14M3 14h14"/></svg></summary>
+      <nav aria-label="Navegação móvel">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn-primary nav-menu-cta" data-wa href="https://wa.me/5512900000000"><img src="./assets/images/whatsapp.svg" width="19" height="19" alt="">Falar no WhatsApp</a>
+      </nav>
+    </details>
   </div>
 </header>
 
 <main id="conteudo">
 <section class="hero" id="inicio" aria-labelledby="titulo">
-  <div class="hero-bg"><img src="./assets/images/obra-vale-do-paraiba.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"></div>
+  <picture class="hero-bg"><source media="(max-width: 768px)" srcset="./assets/images/obra-vale-do-paraiba-768.webp"><img src="./assets/images/obra-vale-do-paraiba.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async"></picture>
   <div class="hero-grid"></div>
   <span class="img-note">Imagens meramente ilustrativas</span>
   <div class="wrap">
@@ -296,7 +307,7 @@
         <li><span class="n">04</span><b>Acompanhamento de obra</b><em>Execução</em></li>
       </ol>
       <div class="signature">
-        <img src="./assets/images/anderson-moura.webp" width="1440" height="1440" alt="" decoding="async">
+        <img src="./assets/images/anderson-moura-128.webp" width="128" height="128" alt="" decoding="async">
         <div><b>Eng. Anderson Fabiano de Moura</b><span class="mono">CREA-SP <span class="ph">000000000</span></span></div>
       </div>
     </div>
@@ -305,10 +316,10 @@
       <div class="diag-head"><span class="mono">Solicitação de orçamento</span><span class="mono">Leva 10 segundos</span></div>
       <div class="diag-body">
         <h2>Qual é a sua situação?</h2>
-        <fieldset>
+        <fieldset id="situacao-group" aria-required="true">
           <legend>1 · Situação</legend>
           <div class="opts">
-            <div class="opt"><input type="radio" name="s" id="o1" value="reg"><label for="o1"><span class="axis">A</span><span><b>Preciso vender, financiar ou averbar</b><small>e o imóvel não está regularizado</small></span></label></div>
+            <div class="opt"><input type="radio" name="s" id="o1" value="reg" required><label for="o1"><span class="axis">A</span><span><b>Preciso vender, financiar ou averbar</b><small>e o imóvel não está regularizado</small></span></label></div>
             <div class="opt"><input type="radio" name="s" id="o2" value="proj"><label for="o2"><span class="axis">B</span><span><b>Vou construir ou ampliar</b><small>casa, comércio ou novo pavimento</small></span></label></div>
             <div class="opt"><input type="radio" name="s" id="o3" value="laudo"><label for="o3"><span class="axis">C</span><span><b>Há trincas ou rachaduras no imóvel</b><small>e quero saber se é grave</small></span></label></div>
             <div class="opt"><input type="radio" name="s" id="o4" value="obra"><label for="o4"><span class="axis">D</span><span><b>Minha obra já começou</b><small>e quero acompanhamento técnico</small></span></label></div>
@@ -316,12 +327,12 @@
           </div>
         </fieldset>
         <div class="row">
-          <div class="field"><label for="cidade">2 · Cidade do imóvel</label><select id="cidade"><option value="">Selecione a cidade</option><option>Taubaté</option><option>São José dos Campos</option><option>Pindamonhangaba</option><option>Tremembé</option><option>Caçapava</option><option>Jacareí</option><option>Guaratinguetá</option><option>Outra cidade do Vale</option></select></div>
+          <div class="field"><label for="cidade">2 · Cidade do imóvel</label><select id="cidade" required aria-required="true"><option value="">Selecione a cidade</option><option>Taubaté</option><option>São José dos Campos</option><option>Pindamonhangaba</option><option>Tremembé</option><option>Caçapava</option><option>Jacareí</option><option>Guaratinguetá</option><option>Outra cidade do Vale</option></select></div>
           <div class="result" id="result" aria-live="polite"><span id="r-label">Serviço indicado: —</span><b id="r-title"></b></div>
         </div>
         <div class="send">
           <a class="btn btn-primary" id="send" href="https://wa.me/5512900000000"><img src="./assets/images/whatsapp.svg" width="19" height="19" alt="">Enviar pelo WhatsApp</a>
-          <p class="msg" id="msg">Abre o WhatsApp com a mensagem pronta · resposta em até 1 dia útil</p>
+          <p class="msg" id="msg" role="status" aria-live="polite">Abre o WhatsApp com a mensagem pronta · resposta em até 1 dia útil</p>
         </div>
       </div>
       <div class="carimbo"><div>Documento<b>Solicitação</b></div><div>Responsável técnico<b>Eng. Anderson F. de Moura</b></div><div>Folha<b>01</b></div></div>
@@ -331,39 +342,38 @@
 
 <section class="block" id="servicos" aria-labelledby="titulo-servicos">
   <div class="wrap">
-    <div class="sh"><span class="axis">01</span><div><span class="mono">Serviços</span><h2 id="titulo-servicos">Quatro serviços, um responsável técnico.</h2></div><p>Cada trabalho é feito, assinado e acompanhado pelo próprio engenheiro, com ART registrada no CREA. Imagens meramente ilustrativas.</p></div>
+    <div class="sh"><div><span class="mono">Serviços</span><h2 id="titulo-servicos">Quatro serviços, um responsável técnico.</h2></div><p>Cada trabalho é feito, assinado e acompanhado pelo próprio engenheiro, com ART registrada no CREA. Imagens meramente ilustrativas.</p></div>
     <div class="services">
       <article class="svc">
-        <div class="art"><img src="./assets/images/casa-concluida.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Casa concluída e iluminada ao anoitecer (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 30L40 8l32 22"/><path d="M16 25v33h48V25"/><rect x="33" y="40" width="14" height="18"/><path d="M52 14l6 6 12-14" stroke-width="2"/><path d="M4 62h72" stroke-dasharray="3 3" stroke-width="1"/></svg></div>
+        <div class="art"><img src="./assets/images/casa-concluida-640.webp" width="640" height="360" loading="lazy" decoding="async" alt="Casa concluída e iluminada ao anoitecer (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M8 30L40 8l32 22"/><path d="M16 25v33h48V25"/><rect x="33" y="40" width="14" height="18"/><path d="M52 14l6 6 12-14" stroke-width="2"/><path d="M4 62h72" stroke-dasharray="3 3" stroke-width="1"/></svg></div>
         <div class="body"><span class="badge">Mais procurado</span><h3>Regularização na prefeitura</h3><p>Levantamento do imóvel, plantas, memorial, ART e acompanhamento do processo até a aprovação.</p><dl><dt>Indicado para</dt><dd>venda, financiamento, averbação e habite-se</dd></dl></div>
         <div class="foot"><span>Folha 01</span><span>Documentação</span></div>
       </article>
       <article class="svc">
-        <div class="art"><img src="./assets/images/fundacoes.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Fundações com armaduras de aço em obra no Vale do Paraíba (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 12h68v7H6zM6 40h68v7H6z"/><path d="M14 19v21M66 19v21" stroke-width="5"/><path d="M8 54h14v6H8zM58 54h14v6H58z"/><path d="M15 47v7M65 47v7"/><path d="M6 4h68M6 1v6M74 1v6" stroke-width="1"/></svg></div>
+        <div class="art"><img src="./assets/images/fundacoes-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Fundações com armaduras de aço em obra no Vale do Paraíba (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 12h68v7H6zM6 40h68v7H6z"/><path d="M14 19v21M66 19v21" stroke-width="5"/><path d="M8 54h14v6H8zM58 54h14v6H58z"/><path d="M15 47v7M65 47v7"/><path d="M6 4h68M6 1v6M74 1v6" stroke-width="1"/></svg></div>
         <div class="body"><h3>Projeto estrutural</h3><p>Dimensionamento de fundações, pilares, vigas e lajes, compatível com a arquitetura e sem desperdício de material.</p><dl><dt>Indicado para</dt><dd>construção nova, ampliação e novo pavimento</dd></dl></div>
         <div class="foot"><span>Folha 02</span><span>Estrutura</span></div>
       </article>
       <article class="svc">
-        <div class="art"><img src="./assets/images/vistoria-estrutura.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Engenheiro em vistoria de estrutura metálica com projeto em mãos (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="44" height="54"/><path d="M22 8l6 11-5 7 7 12-4 8 6 12" stroke-width="1.8"/><circle cx="58" cy="32" r="11"/><path d="M66 40l10 10" stroke-width="3"/></svg></div>
+        <div class="art"><img src="./assets/images/vistoria-estrutura-640.webp" width="640" height="800" loading="lazy" decoding="async" alt="Engenheiro em vistoria de estrutura metálica com projeto em mãos (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><rect x="6" y="6" width="44" height="54"/><path d="M22 8l6 11-5 7 7 12-4 8 6 12" stroke-width="1.8"/><circle cx="58" cy="32" r="11"/><path d="M66 40l10 10" stroke-width="3"/></svg></div>
         <div class="body"><h3>Laudo técnico de trincas</h3><p>Vistoria no local, identificação da causa, avaliação do risco e recomendações, em laudo assinado com fotos.</p><dl><dt>Indicado para</dt><dd>trincas, infiltrações e compra de imóvel usado</dd></dl></div>
         <div class="foot"><span>Folha 03</span><span>Diagnóstico</span></div>
       </article>
       <article class="svc">
-        <div class="art"><img src="./assets/images/obra-vale-do-paraiba.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Casa de concreto em construção com vista para as montanhas (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 58h68"/><path d="M14 58V26h22v32M44 58V12h22v46"/><path d="M14 36h22M14 46h22M44 22h22M44 32h22M44 42h22" stroke-width="1"/><path d="M70 6l4 4-4 4" stroke-width="1"/></svg></div>
+        <div class="art"><img src="./assets/images/obra-vale-do-paraiba-768.webp" width="768" height="512" loading="lazy" decoding="async" alt="Casa de concreto em construção com vista para as montanhas (imagem ilustrativa)"><svg viewBox="0 0 80 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M6 58h68"/><path d="M14 58V26h22v32M44 58V12h22v46"/><path d="M14 36h22M14 46h22M44 22h22M44 32h22M44 42h22" stroke-width="1"/><path d="M70 6l4 4-4 4" stroke-width="1"/></svg></div>
         <div class="body"><h3>Acompanhamento de obra</h3><p>Visitas técnicas nas etapas críticas, conferência da execução e relatório com fotos e pendências.</p><dl><dt>Indicado para</dt><dd>concretagens e obras sem fiscalização diária</dd></dl></div>
         <div class="foot"><span>Folha 04</span><span>Execução</span></div>
       </article>
     </div>
-    <div class="after"><a class="btn btn-outline" href="#diag">Solicitar orçamento</a><span>ou fale direto pelo <a data-wa href="https://wa.me/5512900000000">WhatsApp</a></span></div>
+    <div class="after"><a class="btn btn-outline" href="#diag">Solicitar orçamento</a><span>ou fale direto pelo <a class="inline-link" data-wa href="https://wa.me/5512900000000">WhatsApp</a></span></div>
   </div>
 </section>
 
-
-<section class="block" id="sobre" aria-labelledby="titulo-sobre" style="padding-top:0">
+<section class="block block-tight" id="sobre" aria-labelledby="titulo-sobre">
   <div class="wrap about">
-    <figure class="portrait"><img src="./assets/images/anderson-moura.webp" width="1440" height="1440" loading="lazy" decoding="async" alt="Retrato do engenheiro civil Anderson Fabiano de Moura"><figcaption><span>Eng. Anderson F. de Moura</span><span>Vale do Paraíba</span></figcaption></figure>
+    <figure class="portrait"><img src="./assets/images/anderson-moura-760.webp" width="760" height="760" loading="lazy" decoding="async" alt="Retrato do engenheiro civil Anderson Fabiano de Moura"><figcaption><span>Eng. Anderson F. de Moura</span><span>Vale do Paraíba</span></figcaption></figure>
     <div>
-      <span class="mono">02 · Responsável técnico</span>
+      <span class="mono">Responsável técnico</span>
       <h2 id="titulo-sobre">Atendimento direto com o engenheiro.</h2>
       <p>Sou Anderson Fabiano de Moura, engenheiro civil com atuação no Vale do Paraíba há mais de 5 anos. Cada vistoria, cálculo e documento é feito e assinado por mim, e é comigo que você conversa do início ao fim.</p>
       <dl class="facts">
@@ -376,11 +386,11 @@
   </div>
 </section>
 
-<section class="block" id="duvidas" aria-labelledby="titulo-duvidas" style="padding-top:0">
+<section class="block block-tight" id="duvidas" aria-labelledby="titulo-duvidas">
   <div class="wrap">
     <div class="faq-wrap">
     <div class="faq-intro">
-      <span class="mono">03 · Dúvidas frequentes</span>
+      <span class="mono">Dúvidas frequentes</span>
       <h2 id="titulo-duvidas">Antes de solicitar.</h2>
       <p>As perguntas que mais recebo. Se a sua não está aqui, é só chamar.</p>
       <a class="btn btn-outline" data-wa="Olá, Anderson! Vim pelo site e tenho uma dúvida." href="https://wa.me/5512900000000">Tirar outra dúvida</a>
@@ -395,7 +405,6 @@
     </div>
   </div>
 </section>
-</main>
 
 <section class="contact" id="contato" aria-labelledby="titulo-contato">
   <div class="wrap">
@@ -408,12 +417,14 @@
     </div>
     <div>
       <span class="mono">Para agilizar o orçamento</span>
-      <ol style="margin-top:12px"><li><span>01</span>Cidade e bairro do imóvel</li><li><span>02</span>Descrição da situação</li><li><span>03</span>Fotos do imóvel ou do problema</li><li><span>04</span>Matrícula, IPTU ou planta, se tiver</li></ol>
+      <ol class="contact-steps"><li><span>01</span>Cidade e bairro do imóvel</li><li><span>02</span>Descrição da situação</li><li><span>03</span>Fotos do imóvel ou do problema</li><li><span>04</span>Matrícula, IPTU ou planta, se tiver</li></ol>
     </div>
   </div>
 </section>
+</main>
+
 <footer class="site"><div class="wrap"><span>© 2026 Anderson Fabiano de Moura · Engenharia Civil</span><span>Vale do Paraíba · SP</span><span>Desenvolvido por <a href="https://morzen.com.br/" target="_blank" rel="noopener">Morzen</a></span></div></footer>
-<a class="sticky" href="#diag">Solicitar orçamento</a>
+<nav class="sticky-nav" aria-label="Acesso rápido ao orçamento"><a class="sticky" href="#diag">Solicitar orçamento</a></nav>
 
 <script src="./index.js" defer></script>
 </body>
