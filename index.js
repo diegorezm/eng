@@ -96,7 +96,7 @@ if (form) {
       group?.removeAttribute("aria-describedby");
     } else {
       result.classList.remove("on");
-      rLabel.textContent = "Serviço indicado: —";
+      rLabel.textContent = "Serviço indicado: selecione acima";
       rTitle.textContent = "";
     }
     if (city.value) {
